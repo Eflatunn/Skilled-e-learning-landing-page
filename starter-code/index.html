@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <title>Frontend Mentor | Skilled e-learning landing page</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#div1 {
+  width: 100vw;
+  height: 100vh;
+  background-color: #f5f7fe;
+}
+#div1 ul {
+  list-style-type: none;
+  display: flex;
+}
+#div1 p:nth-child(2) {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #191e42;
+  margin-left: 5vw;
+  margin-top: 16vw;
+}
+#div1 p:nth-child(3) {
+  color: gray;
+  margin-left: 5vw;
+  margin-top: 1vw;
+}
+#div1 p:nth-child(4) {
+  margin-top: 2vw;
+  margin-left: 5vw;
+  background-image: linear-gradient(to top, #f03599, #fd6a4d);
+  padding: 12px 18px;
+  width: fit-content;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
+#div1 img:nth-child(5) {
+  position: absolute;
+  margin-left: 56vw;
+  top: -2vw;
+}
+
+#div2 {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #f5f7fe;
+  gap: 3vw;
+}
+
+#farkli {
+  width: 23%;
+  background-color: white;
+  background-image: linear-gradient(to top, #f03599, #fd6a4d);
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+  border-radius: 15px;
+}
+.kutu {
+  width: 23%;
+  aspect-ratio: 16 / 9;
+  background-color: white;
+  border-radius: 15px;
+  padding: 2vw;
+  min-width: 400px;
+}
+.kutu p:nth-child(1) {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #13183e;
+}
+.kutu p:nth-child(2) {
+  color: grey;
+  margin-top: 5vw;
+  font-size: 1.3rem;
+}
+.kutu p:nth-child(3) {
+  color: #f35d90;
+  font-weight: bold;
+  margin-top: 5vw
+}
+
+#yap {
+  width: fit-content; 
+  background-image: radial-gradient(#e92da7, #903fda); 
+  margin-left: auto;
+  padding: 12px;
+}
+  </style>
+</head>
+<body>
+  <div id="div1">
+    <ul>
+      <li style="margin-right: auto; margin-left: 5vw; margin-top: 2vw;"><img src="/starter-code/assets/logo-dark.svg" alt=""></li>
+      <li style="margin-left: auto; padding: 10px 16px; background-color: #13183e; border-radius: 20px; color: white; margin-right: 9vw; margin-top: 2vw;">Get Started</li>
+    </ul>
+    <p>Maximize skill, <br> minimize budget</p>
+    <p>Our modern courses across a range of in-demand <br> skills will give you the 
+  knowledge you need to live <br> the life you want.</p>
+    <p>Get Started</p>
+    <img id="resim1" src="/starter-code/assets/image-hero-desktop.png" alt="">
+  </div>
+
+
+  <div id="div2">
+    <div id="farkli" style="margin-left: 12.5vw;">
+      <p style="margin-left: 3.5vw; margin-top: 6vw;">Check out our <br> most popular <br> courses!</p>
+    </div>
+    <div class="kutu">
+      <p>Animation</p>
+      <p>Learn the latest animation <br> techniques to create stunning <br> motion 
+  design and captivate <br> your audience.</p>
+      <p>Get Started</p>
+    </div>
+    <div class="kutu">
+      <p>Design</p>
+      <p>Create beautiful, usable <br> interfaces to help shape the <br> future of 
+  how the web looks.</p>
+      <p>Get Started</p>
+    </div>
+    <div class="kutu" style="margin-left: 12.5vw;">
+      <p>Photography</p>
+      <p>Explore critical fundamentals like <br> lighting, composition, and focus <br>
+  to capture exceptional photos.</p>
+      <p>Get Started</p>
+    </div>
+    <div class="kutu">
+      <p>Crypto</p>
+      <p>All you need to know to get <br> started investing in crypto. Go from beginner 
+  to <br> advanced with <br>this 54 hour course.</p>
+      <p>Get Started</p>
+    </div>
+    <div class="kutu">
+      <p>Business</p>
+      <p>A step-by-step playbook to help <br> you start, scale, and sustain your <br> business 
+  without outside <br> investment.</p>
+      <p>Get Started</p>
+    </div>
+  </div>
+  <div style="background-color: #13183e; width: 100%;" ><p id="yap" style="">Get Started</p></div>
+  
+
+</body>
+</html>
